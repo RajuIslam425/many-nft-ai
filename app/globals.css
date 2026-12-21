@@ -1,29 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #080b16;
+  --foreground: #ffffff;
+  --primary: #7c3aed;
+  --secondary: #06b6d4;
+}
+
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f8ff;
-  color: #172554;
-}
-
-main {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 24px;
-  text-align: center;
 }
 
-h1 {
-  color: #2563eb;
-  font-size: 36px;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-p {
-  font-size: 18px;
+button {
+  cursor: pointer;
+  font-family: inherit;
 }
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-button {
+  background: linear-gradient(90deg, #7c3aed, #0891b2);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-weight: 700;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #273449;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+input, textarea, select {
+  background: #111827;
+  color: white;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 12px;
+  width: 100%;
+}
+
